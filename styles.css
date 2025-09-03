@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #444;
+}
+
+.color-section {
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.named {
+    background-color: skyblue;
+    color: white;
+}
+
+.hex {
+    background-color: #fff;
+    color: #FF5733;
+}
+
+.rgb {
+    background-color: rgb(60, 179, 113);
+    color: white;
+}
+
+.rgba {
+    background-color: rgba(255, 0, 0, 0.5);
+    color: black;
+}
+
+.hsl {
+    background-color: white;
+    color: hsl(240, 100%, 50%);
+}
+
+.hsla {
+    background-color: hsla(120, 60%, 50%, 0.4);
+    color: #333;
+}
